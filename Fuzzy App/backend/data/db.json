@@ -1,0 +1,248 @@
+{
+  "users": [
+    {
+      "id": "Y4tPrZrfeib5GhK-",
+      "email": "admin@fuzzy.local",
+      "passwordHash": "4-23rF4mosll245awQf5sA:U_6znSn4XdL-CuMC8D-4FmGcfxU97BDga7wYrIgcbDuHYGLb2sECBlqz9M1Yp-CMoRLbeZv2P4YfI-GMXfjSZQ",
+      "fullName": "Fuzzy Admin",
+      "phone": "",
+      "birthDate": "",
+      "avatarUrl": "",
+      "authProvider": "local",
+      "providerId": null,
+      "role": "admin",
+      "addresses": [],
+      "createdAt": "2026-06-29T03:02:07.427Z",
+      "updatedAt": "2026-06-29T03:02:07.427Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "sofa",
+      "name": "Sofa",
+      "slug": "sofa",
+      "description": "Comfortable sofas for modern living rooms",
+      "isActive": true,
+      "createdAt": "2026-06-29T00:00:00.000Z",
+      "updatedAt": "2026-06-29T00:00:00.000Z"
+    },
+    {
+      "id": "chair",
+      "name": "Chair",
+      "slug": "chair",
+      "description": "Accent chairs, lounge chairs and dining chairs",
+      "isActive": true,
+      "createdAt": "2026-06-29T00:00:00.000Z",
+      "updatedAt": "2026-06-29T00:00:00.000Z"
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "slug": "table",
+      "description": "Coffee tables, side tables and work tables",
+      "isActive": true,
+      "createdAt": "2026-06-29T00:00:00.000Z",
+      "updatedAt": "2026-06-29T00:00:00.000Z"
+    },
+    {
+      "id": "cabinets",
+      "name": "Cabinets",
+      "slug": "cabinets",
+      "description": "Storage cabinets for home organization",
+      "isActive": true,
+      "createdAt": "2026-06-29T00:00:00.000Z",
+      "updatedAt": "2026-06-29T00:00:00.000Z"
+    },
+    {
+      "id": "cupboard",
+      "name": "Cupboard",
+      "slug": "cupboard",
+      "description": "Cupboards for kitchen and living spaces",
+      "isActive": true,
+      "createdAt": "2026-06-29T00:00:00.000Z",
+      "updatedAt": "2026-06-29T00:00:00.000Z"
+    },
+    {
+      "id": "lamp",
+      "name": "Lamp",
+      "slug": "lamp",
+      "description": "Lighting for warm interior details",
+      "isActive": true,
+      "createdAt": "2026-06-29T00:00:00.000Z",
+      "updatedAt": "2026-06-29T00:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "buddy-chair",
+      "slug": "buddy-chair",
+      "name": "Buddy Chair",
+      "subtitle": "Modern saddle arms",
+      "description": "A compact chair with a soft profile for mobile-first product browsing.",
+      "price": 14,
+      "previousPrice": 20,
+      "stock": 32,
+      "rating": 4.5,
+      "images": [
+        {
+          "url": "/assets/images/product/1.png",
+          "alt": "Buddy Chair",
+          "width": 720,
+          "height": 720
+        }
+      ],
+      "categoryId": "chair",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Gray",
+          "hex": "#8E8E8E"
+        },
+        {
+          "name": "Black",
+          "hex": "#222222"
+        }
+      ],
+      "isActive": true,
+      "createdAt": "2026-06-29T00:00:00.000Z",
+      "updatedAt": "2026-06-29T00:00:00.000Z"
+    },
+    {
+      "id": "wingback-chair",
+      "slug": "wingback-chair",
+      "name": "Wingback Chair",
+      "subtitle": "Modern arms chairs",
+      "description": "A wingback lounge chair with mobile-optimized product imagery.",
+      "price": 25,
+      "previousPrice": 35,
+      "stock": 18,
+      "rating": 4.5,
+      "images": [
+        {
+          "url": "/assets/images/product/3.png",
+          "alt": "Wingback Chair",
+          "width": 720,
+          "height": 720
+        }
+      ],
+      "categoryId": "chair",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Brown",
+          "hex": "#7A5230"
+        },
+        {
+          "name": "Cream",
+          "hex": "#E7DDC8"
+        }
+      ],
+      "isActive": true,
+      "createdAt": "2026-06-29T00:00:00.000Z",
+      "updatedAt": "2026-06-29T00:00:00.000Z"
+    },
+    {
+      "id": "mid-century-sofa",
+      "slug": "mid-century-sofa",
+      "name": "Mid Century Sofa",
+      "subtitle": "Modern arms Sofa",
+      "description": "A statement sofa with configurable color and stock data.",
+      "price": 999,
+      "previousPrice": null,
+      "stock": 7,
+      "rating": 4.5,
+      "images": [
+        {
+          "url": "/assets/images/product/4.png",
+          "alt": "Mid Century Sofa",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "categoryId": "sofa",
+      "sizes": [
+        "2 seats",
+        "3 seats"
+      ],
+      "colors": [
+        {
+          "name": "Olive",
+          "hex": "#6F7B4B"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#30343B"
+        }
+      ],
+      "isActive": true,
+      "createdAt": "2026-06-29T00:00:00.000Z",
+      "updatedAt": "2026-06-29T00:00:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1001",
+      "customerName": "Nguyen An",
+      "customerEmail": "an.nguyen@example.com",
+      "customerPhone": "+84 901 234 567",
+      "shippingAddress": "790 Hyde Park Rd, Ontario",
+      "paymentMethod": "Cash on delivery",
+      "status": "processing",
+      "items": [
+        {
+          "productId": "buddy-chair",
+          "name": "Buddy Chair",
+          "image": "/assets/images/product/1.png",
+          "price": 14,
+          "quantity": 2
+        },
+        {
+          "productId": "wingback-chair",
+          "name": "Wingback Chair",
+          "image": "/assets/images/product/3.png",
+          "price": 25,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 53,
+      "shippingFee": 20,
+      "discount": 0,
+      "total": 73,
+      "note": "Call before delivery",
+      "createdAt": "2026-06-29T09:30:00.000Z",
+      "updatedAt": "2026-06-29T09:30:00.000Z"
+    },
+    {
+      "id": "ORD-1002",
+      "customerName": "Linh Tran",
+      "customerEmail": "linh.tran@example.com",
+      "customerPhone": "+84 902 345 678",
+      "shippingAddress": "221 Queen St, Toronto",
+      "paymentMethod": "Visa",
+      "status": "shipped",
+      "items": [
+        {
+          "productId": "mid-century-sofa",
+          "name": "Mid Century Sofa",
+          "image": "/assets/images/product/4.png",
+          "price": 999,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 999,
+      "shippingFee": 20,
+      "discount": 0,
+      "total": 1019,
+      "note": "",
+      "createdAt": "2026-06-28T14:10:00.000Z",
+      "updatedAt": "2026-06-29T07:45:00.000Z"
+    }
+  ]
+}
